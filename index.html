@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ISMC | International Science Meditation Center</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        :root {
+            --primary: #003366;
+            --cream: #fdfaf1;
+            --accent-red: #d32f2f;
+            --accent-yellow: #fbc02d;
+            --accent-green: #388e3c;
+            --accent-black: #212121;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--cream);
+            color: #1a1a1a;
+        }
+        h1, h2, h3 {
+            font-family: 'Merriweather', serif;
+        }
+        .brand-bar {
+            display: flex;
+            height: 4px;
+            width: 100%;
+        }
+        .bar-red { background-color: var(--accent-red); flex: 1; }
+        .bar-yellow { background-color: var(--accent-yellow); flex: 1; }
+        .bar-green { background-color: var(--accent-green); flex: 1; }
+        .bar-black { background-color: var(--accent-black); flex: 1; }
+        
+        .hero-gradient {
+            background: linear-gradient(rgba(0, 51, 102, 0.9), rgba(0, 51, 102, 0.7)), url('https://images.unsplash.com/photo-1506126613408-eca07ce68773?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+        .nav-link:hover {
+            color: var(--accent-red);
+            transition: color 0.3s ease;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(0, 51, 102, 0.1);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Top Brand Bar -->
+    <div class="brand-bar">
+        <div class="bar-red"></div>
+        <div class="bar-yellow"></div>
+        <div class="bar-green"></div>
+        <div class="bar-black"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="sticky top-0 z-50 bg-white/90 backdrop-blur-md shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20">
+                <div class="flex items-center">
+                    <div class="flex-shrink-0 flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-full border-2 border-[#003366] flex items-center justify-center font-bold text-[#003366]">ISMC</div>
+                        <span class="text-xl font-bold text-[#003366] tracking-tight">ISMC GLOBAL</span>
+                    </div>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#" class="nav-link text-sm font-medium">Science</a>
+                    <a href="#" class="nav-link text-sm font-medium">Gravity Breathing</a>
+                    <a href="#" class="nav-link text-sm font-medium">Academy</a>
+                    <a href="#" class="nav-link text-sm font-medium">Archive</a>
+                    <a href="#" class="px-5 py-2 bg-[#003366] text-white rounded-full text-sm font-bold hover:bg-opacity-90 transition">Join Today</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-gradient h-[80vh] flex items-center text-white relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
+            <div class="max-w-3xl">
+                <p class="text-accent-yellow font-bold tracking-[0.3em] uppercase mb-4 text-sm">A New Science of Enlightenment</p>
+                <h1 class="text-5xl md:text-7xl font-bold mb-6 leading-tight">DHARMA in the Age of AI</h1>
+                <p class="text-xl md:text-2xl mb-10 text-gray-200 font-light leading-relaxed">
+                    Bridging ancient universal laws with modern neuroscience through the revolutionary Science of Gravity Breathing.
+                </p>
+                <div class="flex flex-wrap gap-4">
+                    <a href="#" class="bg-white text-[#003366] px-8 py-4 rounded-full font-bold text-lg hover:bg-gray-100 transition">Explore the Science</a>
+                    <a href="#" class="border-2 border-white px-8 py-4 rounded-full font-bold text-lg hover:bg-white/10 transition">Watch Trailer</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="py-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+        <div class="text-center mb-16">
+            <h2 class="text-4xl font-bold text-[#003366] mb-4">Why ISMC?</h2>
+            <p class="text-gray-600 max-w-2xl mx-auto">We provide a logical, evidence-based approach to consciousness that integrates seamlessly with a high-performance lifestyle.</p>
+        </div>
+        
+        <div class="grid md:grid-cols-3 gap-12">
+            <div class="glass-card p-10 rounded-2xl shadow-xl">
+                <div class="w-14 h-14 bg-[#003366] text-white rounded-xl flex items-center justify-center mb-6 text-2xl">
+                    <i class="fas fa-brain"></i>
+                </div>
+                <h3 class="text-2xl font-bold mb-4">Neurological Reset</h3>
+                <p class="text-gray-600 leading-relaxed">Measureable shifts in Vagus Nerve activation and Diaphragmatic precision to optimize your nervous system.</p>
+            </div>
+            <div class="glass-card p-10 rounded-2xl shadow-xl">
+                <div class="w-14 h-14 bg-[#d32f2f] text-white rounded-xl flex items-center justify-center mb-6 text-2xl">
+                    <i class="fas fa-atom"></i>
+                </div>
+                <h3 class="text-2xl font-bold mb-4">Gravity Breathing</h3>
+                <p class="text-gray-600 leading-relaxed">The mechanical foundation of meditation. Align your body with gravity to unlock profound stillness.</p>
+            </div>
+            <div class="glass-card p-10 rounded-2xl shadow-xl">
+                <div class="w-14 h-14 bg-[#388e3c] text-white rounded-xl flex items-center justify-center mb-6 text-2xl">
+                    <i class="fas fa-microchip"></i>
+                </div>
+                <h3 class="text-2xl font-bold mb-4">AI-Era Dharma</h3>
+                <p class="text-gray-600 leading-relaxed">Applying the universal laws of nature to navigate the complexities of a digital, AI-driven world.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Scientific Section -->
+    <section class="bg-white py-24 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                <div>
+                    <h2 class="text-4xl font-bold text-[#003366] mb-8 leading-tight">Beyond Mindfulness:<br>The Evidence of Result</h2>
+                    <p class="text-lg text-gray-700 mb-8 font-light">
+                        At ISMC, we move away from abstract concepts. Our techniques are designed to produce physiological results that can be felt immediately and measured scientifically.
+                    </p>
+                    <div class="space-y-6">
+                        <div class="flex items-start gap-4">
+                            <div class="text-[#388e3c] mt-1"><i class="fas fa-check-circle text-xl"></i></div>
+                            <div>
+                                <h4 class="font-bold">Diaphragm Alignment</h4>
+                                <p class="text-sm text-gray-600">Restoring the mechanical core of human respiration.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <div class="text-[#388e3c] mt-1"><i class="fas fa-check-circle text-xl"></i></div>
+                            <div>
+                                <h4 class="font-bold">Hormonal Equilibrium</h4>
+                                <p class="text-sm text-gray-600">Reducing cortisol levels through autonomous breathing control.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="relative">
+                    <div class="absolute -inset-4 bg-[#003366]/5 rounded-full blur-3xl"></div>
+                    <!-- Placeholder for Brain/Breathing Science Image -->
+                    <div class="relative rounded-3xl overflow-hidden border border-gray-100 shadow-2xl">
+                        <img src="https://images.unsplash.com/photo-1559757175-0eb30cd8c063?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" alt="Neurology Research" class="w-full">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-[#212121] text-white py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid md:grid-cols-4 gap-12">
+            <div class="col-span-2">
+                <h2 class="text-2xl font-bold mb-6">ISMC GLOBAL</h2>
+                <p class="text-gray-400 max-w-md leading-relaxed">
+                    The International Science Meditation Center is dedicated to global enlightenment through the fusion of ancient wisdom and modern empirical science.
+                </p>
+                <div class="flex gap-4 mt-8">
+                    <a href="#" class="text-gray-400 hover:text-white text-2xl transition"><i class="fab fa-youtube"></i></a>
+                    <a href="#" class="text-gray-400 hover:text-white text-2xl transition"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="text-gray-400 hover:text-white text-2xl transition"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+            <div>
+                <h4 class="font-bold mb-6">Explore</h4>
+                <ul class="space-y-4 text-gray-400 text-sm">
+                    <li><a href="#" class="hover:text-white">Academy Courses</a></li>
+                    <li><a href="#" class="hover:text-white">Scientific Whitepapers</a></li>
+                    <li><a href="#" class="hover:text-white">Live Workshops</a></li>
+                    <li><a href="#" class="hover:text-white">Store</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-bold mb-6">Contact</h4>
+                <ul class="space-y-4 text-gray-400 text-sm">
+                    <li>info@ismc-global.org</li>
+                    <li>Seoul | Global Support</li>
+                    <li class="pt-4">
+                        <div class="brand-bar h-[2px]">
+                            <div class="bar-red"></div>
+                            <div class="bar-yellow"></div>
+                            <div class="bar-green"></div>
+                            <div class="bar-black"></div>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-20 pt-8 border-t border-gray-800 text-center text-gray-500 text-xs">
+            &copy; 2025 International Science Meditation Center. All rights reserved.
+        </div>
+    </footer>
+
+</body>
+</html>
